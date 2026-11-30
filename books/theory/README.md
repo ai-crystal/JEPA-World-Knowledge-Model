@@ -4,7 +4,7 @@
 
 2026 年的一项工作把柏拉图表征假设写成了定理：只要正样本是同一个场景的两次观测，分别训练的编码器就会学到同一个嵌入，两两之间只差一个旋转；而下一词预测在形式上也是 JEPA，只是正样本太窄。这一册给出定理、证明骨架、数值验证，以及它在真实数据上管不到的地方。
 
-共 11 章 · 128 页
+共 11 章 · 123 页
 
 [从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/JEPA-World-Knowledge-Model/output/v3-theory.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
 

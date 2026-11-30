@@ -4,7 +4,7 @@
 
 语言模型把整个互联网读了一遍，却仍然说不清一个杯子放在桌沿时会不会掉下去。它缺的不是参数，而是关于世界的那份表征。JEPA 给出的答案很克制：不去重建像素，只在表征空间里预测。这一册从输入法联想讲到世界模型，把这条路上的每个概念都摊开讲一遍，不预设任何自监督学习的基础。
 
-共 13 章 · 147 页
+共 13 章 · 144 页
 
 [从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/JEPA-World-Knowledge-Model/output/v1-basics.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
 

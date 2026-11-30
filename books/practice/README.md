@@ -4,7 +4,7 @@
 
 同一个网络、同一批数据，只改动“什么算作正样本”，对齐水平可以差出一倍；白化之后还要管形状，SIGReg 把这件事变成一条可以证明的目标函数。这一册讲的是工程：目标函数怎么选，超参怎么配，塌缩怎么早发现，视图该怎么构造，指标该怎么读。
 
-共 12 章 · 141 页
+共 12 章 · 140 页
 
 [从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/JEPA-World-Knowledge-Model/output/v2-practice.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
 
