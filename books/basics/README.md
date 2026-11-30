@@ -6,7 +6,7 @@
 
 共 13 章 · 147 页
 
-[从第 1 章开始](chapters/ch01.md)　·　<a href="../../output/v1-basics.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
+[从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/JEPA-World-Knowledge-Model/output/v1-basics.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
 
 ## 目录
 
