@@ -11,7 +11,7 @@
 一支向量是空间里的一支箭头，只带两个信息，长度和方向。内积回答的问题是，把 $a$ 投影到 $b$ 的方向上，能落下多长的一截，再乘上 $b$ 本身的长度。
 
 $$
-\langle a, b\rangle = a^\top b = \sum_{i=1}^{d} a_i b_i = \lVert a\rVert\,\lVert b\rVert\cos\theta .
+\langle a, b\rangle = a^\top b = \sum_{i=1}^{d} a_i b_i = \lVert a\rVert\thinspace{}\lVert b\rVert\cos\theta .
 $$
 
 $\theta$ 是两支箭头的夹角。等式左边是逐项相乘再相加，右边是长度乘长度再乘夹角余弦，两边相等这件事把代数和几何接在了一起。内积为零表示夹角九十度，两支箭头谁也不往谁身上投影，称它们正交。
@@ -19,7 +19,7 @@ $\theta$ 是两支箭头的夹角。等式左边是逐项相乘再相加，右�
 把长度除掉，只剩方向，得到余弦相似度
 
 $$
-\cos\theta = \frac{a^\top b}{\lVert a\rVert\,\lVert b\rVert}.
+\cos\theta = \frac{a^\top b}{\lVert a\rVert\thinspace{}\lVert b\rVert}.
 $$
 
 它的取值范围是 $-1$ 到 $1$。取 $1$ 表示方向完全一致，取 $0$ 表示无关，取 $-1$ 表示正好相反。它对长度完全不敏感，$a$ 和 $100a$ 的余弦相似度就是 $1$。
@@ -83,15 +83,15 @@ $Q$ 是正交矩阵，列是特征向量。$\Lambda$ 是对角矩阵，对角线
 为什么特征向量一定正交，推导只有两行。取两个不同的特征值 $\lambda_i \neq \lambda_j$ 和对应的特征向量 $v_i, v_j$，利用 $A$ 的对称性，
 
 $$
-\lambda_i\, v_i^\top v_j = (A v_i)^\top v_j = v_i^\top A v_j = \lambda_j\, v_i^\top v_j .
+\lambda_i\thinspace{} v_i^\top v_j = (A v_i)^\top v_j = v_i^\top A v_j = \lambda_j\thinspace{} v_i^\top v_j .
 $$
 
-把右边移到左边，得到 $(\lambda_i - \lambda_j)\, v_i^\top v_j = 0$。两个特征值不相等，括号不为零，只能有 $v_i^\top v_j = 0$。中间那一步用到的正是 $A^\top = A$，不对称的矩阵走不通这条推导，特征向量也就未必正交。
+把右边移到左边，得到 $(\lambda_i - \lambda_j)\thinspace{} v_i^\top v_j = 0$。两个特征值不相等，括号不为零，只能有 $v_i^\top v_j = 0$。中间那一步用到的正是 $A^\top = A$，不对称的矩阵走不通这条推导，特征向量也就未必正交。
 
 谱分解还能写成另一种样子
 
 $$
-A = \sum_{j=1}^{d} \lambda_j\, v_j v_j^\top .
+A = \sum_{j=1}^{d} \lambda_j\thinspace{} v_j v_j^\top .
 $$
 
 每一项 $\lambda_j v_j v_j^\top$ 是一个秩一矩阵，它把任意向量投影到 $v_j$ 这个方向上，再乘上 $\lambda_j$。整个矩阵就是 $d$ 个这样的投影叠起来。这个写法在讲主成分和谱嵌入时比矩阵形式好用，因为它把“沿哪个方向、放大多少倍”拆开摆在了明面上。
@@ -139,7 +139,7 @@ $$
 保内积这一条值得单独写出来
 
 $$
-(Qa)^\top (Qb) = a^\top Q^\top Q\, b = a^\top b .
+(Qa)^\top (Qb) = a^\top Q^\top Q\thinspace{} b = a^\top b .
 $$
 
 距离、夹角、余弦相似度、特征值，全都只依赖内积，所以它们在正交变换下全部不变。两团点云如果只差一个正交矩阵，任何基于内积的指标都分不出它们。这就是“差一个旋转”在表征上等于“完全一样”的技术含义。
@@ -147,7 +147,7 @@ $$
 二维的旋转长这样
 
 $$
-R(\theta) = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}.
+R(\theta) = \begin{pmatrix} \cos\theta & -\sin\theta \cr \sin\theta & \cos\theta \end{pmatrix}.
 $$
 
 三维需要三个角，四维需要六个。一般的规律是 $k$ 阶正交矩阵有 $k(k-1)/2$ 个自由参数，因为 $k^2$ 个元素要满足 $k(k+1)/2$ 条独立的正交约束。第 4 章命题 2 里“$k$ 对样本足以定出旋转”，算的就是这个数。
@@ -213,7 +213,7 @@ $W$ 是邻接矩阵，$W_{ij}$ 是点 $i$ 与点 $j$ 之间的边权，没有边
 拉普拉斯的真正含义在一个二次型里
 
 $$
-f^\top L f = \frac{1}{2}\sum_{i,j} W_{ij}\,(f_i - f_j)^2 .
+f^\top L f = \frac{1}{2}\sum_{i,j} W_{ij}\thinspace{}(f_i - f_j)^2 .
 $$
 
 $f$ 是给每个点指派的一个数。这个式子把“相邻的点取值差多少”加起来，边权越大的地方，差一点罚得越重。$L$ 因此是一个平滑度的度量，$f^\top L f$ 小表示 $f$ 在图上变化缓慢。
