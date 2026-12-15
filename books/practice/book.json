@@ -1,8 +1,8 @@
 {
-  "series": "同一张世界的地图　三部曲",
+  "series": "世界知识表征模型　三部曲",
   "series_slug": "JEPA-World-Knowledge-Model",
-  "title": "同一张世界的地图·进阶篇",
-  "cover_title": "同一张世界的地图",
+  "title": "世界知识表征模型·进阶篇",
+  "cover_title": "世界知识表征模型",
   "volume": "02",
   "volume_name": "进阶篇",
   "subtitle": "联合嵌入预测的训练与工程",
